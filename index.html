@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sara Sabeti | Interior Designer</title>
+  <meta name="description" content="Sara Sabeti is an interior designer creating kitchens, offices, homes and products with a love for simple, beautiful spaces.">
+  <meta name="author" content="Sara Sabeti">
+  <meta name="theme-color" content="#f1e5e5">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Sara Sabeti | Interior Designer">
+  <meta property="og:description" content="Kitchen, office, residential and product design by Sara Sabeti.">
+  <meta property="og:image" content="img/hero.webp">
+  <link rel="preload" as="image" href="img/hero.webp" media="(min-width:701px)">
+  <link rel="icon" href="favicon.ico" sizes="32x32">
+  <link rel="apple-touch-icon" href="img/favicon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#projects">Skip to projects</a>
+
+  <header class="header">
+    <a class="header__logo" href="#home" aria-label="Sara Sabeti, home"><img src="img/logo.png" alt="Sara Sabeti Interior Designer" width="924" height="341"></a>
+    <button class="burger" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <picture>
+        <source media="(max-width:700px)" srcset="img/hero-mobile-sm.webp">
+        <img src="img/hero.webp" alt="Interior of a beauty salon designed by Sara Sabeti" fetchpriority="high">
+      </picture>
+      <div class="hero__text">
+        <p class="eyebrow">Interior design studio</p>
+        <h1>Design creates culture<br>Culture shapes values</h1>
+        <a class="btn btn--light" href="#projects">View projects</a>
+      </div>
+    </section>
+
+    <section class="split" id="about">
+      <div class="split__img reveal"><img src="img/about.webp" alt="Sara Sabeti styling a console table" width="569" height="1125" loading="lazy"></div>
+      <div class="split__text reveal">
+        <p class="eyebrow">About Sara</p>
+        <h2>Beautiful interiors don't happen by chance</h2>
+        <p>I'm here to help you design your home, whether it's a renovation or a new build, or if you're a developer who needs a keen eye for design.</p>
+        <p>I believe that excellent design reflects both individuality and personal taste. I work on residential and commercial projects, with clients ranging from individuals to builders and architects.</p>
+        <p>I've loved art and design since childhood, and studied graphic design and industrial design before earning my master's degree in Interior Design at Swinburne University of Technology in Melbourne.</p>
+        <a class="btn" href="files/Resume.pdf" target="_blank" rel="noopener">Download my resume</a>
+      </div>
+    </section>
+
+    <section class="quote" aria-label="Philosophy">
+      <img src="img/hero-2.webp" alt="" loading="lazy">
+      <blockquote class="reveal">Values determine the future</blockquote>
+    </section>
+
+    <section class="projects" id="projects">
+      <div class="section-head reveal">
+        <p class="eyebrow">Portfolio</p>
+        <h2>Design Projects</h2>
+      </div>
+      <div class="filters" role="group" aria-label="Filter projects">
+      <button data-filter="kitchen" aria-pressed="true">Kitchen</button>
+      <button data-filter="office" aria-pressed="false">Office</button>
+      <button data-filter="residential" aria-pressed="false">Residential</button>
+      <button data-filter="product" aria-pressed="false">Product</button>
+      <button data-filter="catalogue" aria-pressed="false">Catalogue</button>
+      <button data-filter="university" aria-pressed="false">University</button>
+      </div>
+      <div class="grid">
+      <button class="card reveal is-feature" data-cat="kitchen" data-name="Shahran" data-kind="Modern kitchen" data-imgs="[&quot;kitchen-shahran-modern-kitchen-1&quot;, &quot;kitchen-shahran-modern-kitchen-2&quot;, &quot;kitchen-shahran-modern-kitchen-3&quot;, &quot;kitchen-shahran-modern-kitchen-4&quot;, &quot;kitchen-shahran-modern-kitchen-5&quot;, &quot;kitchen-shahran-modern-kitchen-6&quot;, &quot;kitchen-shahran-modern-kitchen-7&quot;]">
+        <div class="card__img"><img src="img/kitchen-shahran-modern-kitchen-1-sm.webp" srcset="img/kitchen-shahran-modern-kitchen-1-sm.webp 700w, img/kitchen-shahran-modern-kitchen-1.webp 1600w" sizes="(min-width:1000px) 50vw, 100vw" alt="Shahran, modern kitchen by Sara Sabeti" loading="lazy"></div>
+        <div class="card__meta"><h3>Shahran</h3><small>Modern kitchen · 7 photos</small></div>
+      </button>
+      <button class="card reveal" data-cat="kitchen" data-name="Vanak" data-kind="Modern kitchen" data-imgs="[&quot;kitchen-vanak-modern-kitchen-1&quot;, &quot;kitchen-vanak-modern-kitchen-2&quot;, &quot;kitchen-vanak-modern-kitchen-3&quot;, &quot;kitchen-vanak-modern-kitchen-4&quot;]">
+        <div class="card__img"><img src="img/kitchen-vanak-modern-kitchen-1-sm.webp" srcset="img/kitchen-vanak-modern-kitchen-1-sm.webp 700w, img/kitchen-vanak-modern-kitchen-1.webp 1600w" sizes="(min-width:1000px) 50vw, 100vw" alt="Vanak, modern kitchen by Sara Sabeti" loading="lazy"></div>
+        <div class="card__meta"><h3>Vanak</h3><small>Modern kitchen · 4 photos</small></div>
+      </button>
+      <button class="card reveal" data-cat="kitchen" data-name="Zafar" data-kind="Modern kitchen" data-imgs="[&quot;kitchen-zafar-modern-kitchen-1&quot;, &quot;kitchen-zafar-modern-kitchen-2&quot;, &quot;kitchen-zafar-modern-kitchen-3&quot;]">
+        <div class="card__img"><img src="img/kitchen-zafar-modern-kitchen-1-sm.webp" srcset="img/kitchen-zafar-modern-kitchen-1-sm.webp 700w, img/kitchen-zafar-modern-kitchen-1.webp 1600w" sizes="(min-width:1000px) 50vw, 100vw" alt="Zafar, modern kitchen by Sara Sabeti" loading="lazy"></div>
+        <div class="card__meta"><h3>Zafar</h3><small>Modern kitchen · 3 photos</small></div>
+      </button>
+      <button class="card reveal" data-cat="kitchen" data-name="Georgia" data-kind="Modern kitchen" data-imgs="[&quot;kitchen-georgia-modern-kitchen-1&quot;, &quot;kitchen-georgia-modern-kitchen-2&quot;]">
+        <div class="card__img"><img src="img/kitchen-georgia-modern-kitchen-1-sm.webp" srcset="img/kitchen-georgia-modern-kitchen-1-sm.webp 700w, img/kitchen-georgia-modern-kitchen-1.webp 1600w" sizes="(min-width:1000px) 50vw, 100vw" alt="Georgia, modern kitchen by Sara Sabeti" loading="lazy"></div>
+        <div class="card__meta"><h3>Georgia</h3><small>Modern kitchen · 2 photos</small></div>
+      </button>
+      <button class="card reveal" data-cat="kitchen" data-name="Kaj" data-kind="Modern kitchen" data-imgs="[&quot;kitchen-kaj-modern-kitchen-1&quot;, &quot;kitchen-kaj-modern-kitchen-2&quot;, &quot;kitchen-kaj-modern-kitchen-3&quot;]">
+        <div class="card__img"><img src="img/kitchen-kaj-modern-kitchen-1-sm.webp" srcset="img/kitchen-kaj-modern-kitchen-1-sm.webp 700w, img/kitchen-kaj-modern-kitchen-1.webp 1600w" sizes="(min-width:1000px) 50vw, 100vw" alt="Kaj, modern kitchen by Sara Sabeti" loading="lazy"></div>
+        <div class="card__meta"><h3>Kaj</h3><small>Modern kitchen · 3 photos</small></div>
+      </button>
+      <button class="card reveal" data-cat="kitchen" data-name="Farahzadi" data-kind="Modern kitchen" data-imgs="[&quot;kitchen-farahzadi-modern-kitchen-1&quot;, &quot;kitchen-farahzadi-modern-kitchen-2&quot;]">
+        <div class="card__img"><img src="img/kitchen-farahzadi-modern-kitchen-1-sm.webp" srcset="img/kitchen-farahzadi-modern-kitchen-1-sm.webp 700w, img/kitchen-farahzadi-modern-kitchen-1.webp 1600w" sizes="(min-width:1000px) 50vw, 100vw" alt="Farahzadi, modern kitchen by Sara Sabeti" loading="lazy"></div>
+        <div class="card__meta"><h3>Farahzadi</h3><small>Modern kitchen · 2 photos</small></div>
+      </button>
+      <button class="card reveal" data-cat="kitchen" data-name="Sarv" data-kind="Modern kitchen" data-imgs="[&quot;kitchen-sarv-modern-kitchen-1&quot;, &quot;kitchen-sarv-modern-kitchen-2&quot;, &quot;kitchen-sarv-modern-kitchen-3&quot;]">
+        <div class="card__img"><img src="img/kitchen-sarv-modern-kitchen-1-sm.webp" srcset="img/kitchen-sarv-modern-kitchen-1-sm.webp 700w, img/kitchen-sarv-modern-kitchen-1.webp 1600w" sizes="(min-width:1000px) 50vw, 100vw" alt="Sarv, modern kitchen by Sara Sabeti" loading="lazy"></div>
+        <div class="card__meta"><h3>Sarv</h3><small>Modern kitchen · 3 photos</small></div>
+      </button>
+      <button class="card reveal" data-cat="kitchen" data-name="Shahran" data-kind="Classic kitchen" data-imgs="[&quot;kitchen-shahran-classic-kitchen-1&quot;, &quot;kitchen-shahran-classic-kitchen-2&quot;, &quot;kitchen-shahran-classic-kitchen-3&quot;, &quot;kitchen-shahran-classic-kitchen-4&quot;, &quot;kitchen-shahran-classic-kitchen-5&quot;, &quot;kitchen-shahran-classic-kitchen-6&quot;]">
+        <div class="card__img"><img src="img/kitchen-shahran-classic-kitchen-1-sm.webp" srcset="img/kitchen-shahran-classic-kitchen-1-sm.webp 700w, img/kitchen-shahran-classic-kitchen-1.webp 1600w" sizes="(min-width:1000px) 50vw, 100vw" alt="Shahran, classic kitchen by Sara Sabeti" loading="lazy"></div>
+        <div class="card__meta"><h3>Shahran</h3><small>Classic kitchen · 6 photos</small></div>
+      </button>
+      <button class="card reveal" data-cat="kitchen" data-name="Sarv" data-kind="Classic kitchen" data-imgs="[&quot;kitchen-sarv-classic-kitchen-1&quot;, &quot;kitchen-sarv-classic-kitchen-2&quot;, &quot;kitchen-sarv-classic-kitchen-3&quot;, &quot;kitchen-sarv-classic-kitchen-4&quot;]">
+        <div class="card__img"><img src="img/kitchen-sarv-classic-kitchen-1-sm.webp" srcset="img/kitchen-sarv-classic-kitchen-1-sm.webp 700w, img/kitchen-sarv-classic-kitchen-1.webp 1600w" sizes="(min-width:1000px) 50vw, 100vw" alt="Sarv, classic kitchen by Sara Sabeti" loading="lazy"></div>
+        <div class="card__meta"><h3>Sarv</h3><small>Classic kitchen · 4 photos</small></div>
+      </button>
+      <button class="card reveal" data-cat="kitchen" data-name="Heravi" data-kind="Classic kitchen" data-imgs="[&quot;kitchen-heravi-classic-kitchen-1&quot;, &quot;kitchen-heravi-classic-kitchen-2&quot;, &quot;kitchen-heravi-classic-kitchen-3&quot;, &quot;kitchen-heravi-classic-kitchen-4&quot;, &quot;kitchen-heravi-classic-kitchen-5&quot;]">
+        <div class="card__img"><img src="img/kitchen-heravi-classic-kitchen-1-sm.webp" srcset="img/kitchen-heravi-classic-kitchen-1-sm.webp 700w, img/kitchen-heravi-classic-kitchen-1.webp 1600w" sizes="(min-width:1000px) 50vw, 100vw" alt="Heravi, classic kitchen by Sara Sabeti" loading="lazy"></div>
+        <div class="card__meta"><h3>Heravi</h3><small>Classic kitchen · 5 photos</small></div>
+      </button>
+      <button class="card reveal" data-cat="kitchen" data-name="Pasdaran" data-kind="Classic kitchen" data-imgs="[&quot;kitchen-pasdaran-classic-kitchen-1&quot;, &quot;kitchen-pasdaran-classic-kitchen-2&quot;]">
+        <div class="card__img"><img src="img/kitchen-pasdaran-classic-kitchen-1-sm.webp" srcset="img/kitchen-pasdaran-classic-kitchen-1-sm.webp 700w, img/kitchen-pasdaran-classic-kitchen-1.webp 1600w" sizes="(min-width:1000px) 50vw, 100vw" alt="Pasdaran, classic kitchen by Sara Sabeti" loading="lazy"></div>
+        <div class="card__meta"><h3>Pasdaran</h3><small>Classic kitchen · 2 photos</small></div>
+      </button>
+      <button class="card reveal" data-cat="kitchen" data-name="24 Metri" data-kind="Classic kitchen" data-imgs="[&quot;kitchen-24-metri-classic-kitchen-1&quot;, &quot;kitchen-24-metri-classic-kitchen-2&quot;]">
+        <div class="card__img"><img src="img/kitchen-24-metri-classic-kitchen-1-sm.webp" srcset="img/kitchen-24-metri-classic-kitchen-1-sm.webp 700w, img/kitchen-24-metri-classic-kitchen-1.webp 1600w" sizes="(min-width:1000px) 50vw, 100vw" alt="24 Metri, classic kitchen by Sara Sabeti" loading="lazy"></div>
+        <div class="card__meta"><h3>24 Metri</h3><small>Classic kitchen · 2 photos</small></div>
+      </button>
+      <button class="card reveal" data-cat="kitchen" data-name="24 Metri II" data-kind="Classic kitchen" data-imgs="[&quot;kitchen-24-metri-ii-classic-kitchen-1&quot;]">
+        <div class="card__img"><img src="img/kitchen-24-metri-ii-classic-kitchen-1-sm.webp" srcset="img/kitchen-24-metri-ii-classic-kitchen-1-sm.webp 700w, img/kitchen-24-metri-ii-classic-kitchen-1.webp 1600w" sizes="(min-width:1000px) 50vw, 100vw" alt="24 Metri II, classic kitchen by Sara Sabeti" loading="lazy"></div>
+        <div class="card__meta"><h3>24 Metri II</h3><small>Classic kitchen · 1 photo</small></div>
+      </button>
+      <button class="card reveal" data-cat="office" data-name="Saadat Abad" data-kind="Office" data-imgs="[&quot;office-saadat-abad-office-1&quot;, &quot;office-saadat-abad-office-2&quot;, &quot;office-saadat-abad-office-3&quot;, &quot;office-saadat-abad-office-4&quot;, &quot;office-saadat-abad-office-5&quot;, &quot;office-saadat-abad-office-6&quot;, &quot;office-saadat-abad-office-7&quot;, &quot;office-saadat-abad-office-8&quot;, &quot;office-saadat-abad-office-9&quot;, &quot;office-saadat-abad-office-10&quot;, &quot;office-saadat-abad-office-11&quot;, &quot;office-saadat-abad-office-12&quot;, &quot;office-saadat-abad-office-13&quot;, &quot;office-saadat-abad-office-14&quot;, &quot;office-saadat-abad-office-15&quot;, &quot;office-saadat-abad-office-16&quot;]">
+        <div class="card__img"><img src="img/office-saadat-abad-office-1-sm.webp" srcset="img/office-saadat-abad-office-1-sm.webp 700w, img/office-saadat-abad-office-1.webp 1600w" sizes="(min-width:1000px) 50vw, 100vw" alt="Saadat Abad, office by Sara Sabeti" loading="lazy"></div>
+        <div class="card__meta"><h3>Saadat Abad</h3><small>Office · 16 photos</small></div>
+      </button>
+      <button class="card reveal" data-cat="office" data-name="Pasdaran I" data-kind="Office" data-imgs="[&quot;office-pasdaran-i-office-1&quot;, &quot;office-pasdaran-i-office-2&quot;, &quot;office-pasdaran-i-office-3&quot;, &quot;office-pasdaran-i-office-4&quot;, &quot;office-pasdaran-i-office-5&quot;, &quot;office-pasdaran-i-office-6&quot;, &quot;office-pasdaran-i-office-7&quot;, &quot;office-pasdaran-i-office-8&quot;, &quot;office-pasdaran-i-office-9&quot;, &quot;office-pasdaran-i-office-10&quot;]">
+        <div class="card__img"><img src="img/office-pasdaran-i-office-1-sm.webp" srcset="img/office-pasdaran-i-office-1-sm.webp 700w, img/office-pasdaran-i-office-1.webp 1600w" sizes="(min-width:1000px) 50vw, 100vw" alt="Pasdaran I, office by Sara Sabeti" loading="lazy"></div>
+        <div class="card__meta"><h3>Pasdaran I</h3><small>Office · 10 photos</small></div>
+      </button>
+      <button class="card reveal" data-cat="office" data-name="Pasdaran II" data-kind="Office" data-imgs="[&quot;office-pasdaran-ii-office-1&quot;, &quot;office-pasdaran-ii-office-2&quot;, &quot;office-pasdaran-ii-office-3&quot;, &quot;office-pasdaran-ii-office-4&quot;, &quot;office-pasdaran-ii-office-5&quot;, &quot;office-pasdaran-ii-office-6&quot;, &quot;office-pasdaran-ii-office-7&quot;]">
+        <div class="card__img"><img src="img/office-pasdaran-ii-office-1-sm.webp" srcset="img/office-pasdaran-ii-office-1-sm.webp 700w, img/office-pasdaran-ii-office-1.webp 1600w" sizes="(min-width:1000px) 50vw, 100vw" alt="Pasdaran II, office by Sara Sabeti" loading="lazy"></div>
+        <div class="card__meta"><h3>Pasdaran II</h3><small>Office · 7 photos</small></div>
+      </button>
+      <button class="card reveal" data-cat="office" data-name="Georgia" data-kind="Office" data-imgs="[&quot;office-georgia-office-1&quot;, &quot;office-georgia-office-2&quot;, &quot;office-georgia-office-3&quot;, &quot;office-georgia-office-4&quot;, &quot;office-georgia-office-5&quot;, &quot;office-georgia-office-6&quot;, &quot;office-georgia-office-7&quot;, &quot;office-georgia-office-8&quot;, &quot;office-georgia-office-9&quot;, &quot;office-georgia-office-10&quot;, &quot;office-georgia-office-11&quot;, &quot;office-georgia-office-12&quot;, &quot;office-georgia-office-13&quot;]">
+        <div class="card__img"><img src="img/office-georgia-office-1-sm.webp" srcset="img/office-georgia-office-1-sm.webp 700w, img/office-georgia-office-1.webp 1600w" sizes="(min-width:1000px) 50vw, 100vw" alt="Georgia, office by Sara Sabeti" loading="lazy"></div>
+        <div class="card__meta"><h3>Georgia</h3><small>Office · 13 photos</small></div>
+      </button>
+      <button class="card reveal" data-cat="residential" data-name="Georgia (Wake)" data-kind="Residence" data-imgs="[&quot;residential-georgia-wake-residence-1&quot;, &quot;residential-georgia-wake-residence-2&quot;, &quot;residential-georgia-wake-residence-3&quot;]">
+        <div class="card__img"><img src="img/residential-georgia-wake-residence-1-sm.webp" srcset="img/residential-georgia-wake-residence-1-sm.webp 700w, img/residential-georgia-wake-residence-1.webp 1600w" sizes="(min-width:1000px) 50vw, 100vw" alt="Georgia (Wake), residence by Sara Sabeti" loading="lazy"></div>
+        <div class="card__meta"><h3>Georgia (Wake)</h3><small>Residence · 3 photos</small></div>
+      </button>
+      <button class="card reveal" data-cat="residential" data-name="Tabriz" data-kind="Residence" data-imgs="[&quot;residential-tabriz-residence-1&quot;, &quot;residential-tabriz-residence-2&quot;]">
+        <div class="card__img"><img src="img/residential-tabriz-residence-1-sm.webp" srcset="img/residential-tabriz-residence-1-sm.webp 700w, img/residential-tabriz-residence-1.webp 1600w" sizes="(min-width:1000px) 50vw, 100vw" alt="Tabriz, residence by Sara Sabeti" loading="lazy"></div>
+        <div class="card__meta"><h3>Tabriz</h3><small>Residence · 2 photos</small></div>
+      </button>
+      <button class="card reveal" data-cat="residential" data-name="Fereshteh" data-kind="Residence" data-imgs="[&quot;residential-fereshteh-residence-1&quot;, &quot;residential-fereshteh-residence-2&quot;]">
+        <div class="card__img"><img src="img/residential-fereshteh-residence-1-sm.webp" srcset="img/residential-fereshteh-residence-1-sm.webp 700w, img/residential-fereshteh-residence-1.webp 1600w" sizes="(min-width:1000px) 50vw, 100vw" alt="Fereshteh, residence by Sara Sabeti" loading="lazy"></div>
+        <div class="card__meta"><h3>Fereshteh</h3><small>Residence · 2 photos</small></div>
+      </button>
+      <button class="card reveal" data-cat="residential" data-name="Elahiyeh" data-kind="Residence" data-imgs="[&quot;residential-elahiyeh-residence-1&quot;, &quot;residential-elahiyeh-residence-2&quot;, &quot;residential-elahiyeh-residence-3&quot;, &quot;residential-elahiyeh-residence-4&quot;]">
+        <div class="card__img"><img src="img/residential-elahiyeh-residence-1-sm.webp" srcset="img/residential-elahiyeh-residence-1-sm.webp 700w, img/residential-elahiyeh-residence-1.webp 1600w" sizes="(min-width:1000px) 50vw, 100vw" alt="Elahiyeh, residence by Sara Sabeti" loading="lazy"></div>
+        <div class="card__meta"><h3>Elahiyeh</h3><small>Residence · 4 photos</small></div>
+      </button>
+      <button class="card reveal" data-cat="residential" data-name="Georgia II" data-kind="Residence" data-imgs="[&quot;residential-georgia-ii-residence-1&quot;, &quot;residential-georgia-ii-residence-2&quot;, &quot;residential-georgia-ii-residence-3&quot;]">
+        <div class="card__img"><img src="img/residential-georgia-ii-residence-1-sm.webp" srcset="img/residential-georgia-ii-residence-1-sm.webp 700w, img/residential-georgia-ii-residence-1.webp 1600w" sizes="(min-width:1000px) 50vw, 100vw" alt="Georgia II, residence by Sara Sabeti" loading="lazy"></div>
+        <div class="card__meta"><h3>Georgia II</h3><small>Residence · 3 photos</small></div>
+      </button>
+      <button class="card reveal" data-cat="residential" data-name="Residence I" data-kind="Residence" data-imgs="[&quot;residential-residence-i-residence-1&quot;, &quot;residential-residence-i-residence-2&quot;, &quot;residential-residence-i-residence-3&quot;]">
+        <div class="card__img"><img src="img/residential-residence-i-residence-1-sm.webp" srcset="img/residential-residence-i-residence-1-sm.webp 700w, img/residential-residence-i-residence-1.webp 1600w" sizes="(min-width:1000px) 50vw, 100vw" alt="Residence I, residence by Sara Sabeti" loading="lazy"></div>
+        <div class="card__meta"><h3>Residence I</h3><small>Residence · 3 photos</small></div>
+      </button>
+      <button class="card reveal" data-cat="residential" data-name="Residence II" data-kind="Residence" data-imgs="[&quot;residential-residence-ii-residence-1&quot;, &quot;residential-residence-ii-residence-2&quot;, &quot;residential-residence-ii-residence-3&quot;]">
+        <div class="card__img"><img src="img/residential-residence-ii-residence-1-sm.webp" srcset="img/residential-residence-ii-residence-1-sm.webp 700w, img/residential-residence-ii-residence-1.webp 1600w" sizes="(min-width:1000px) 50vw, 100vw" alt="Residence II, residence by Sara Sabeti" loading="lazy"></div>
+        <div class="card__meta"><h3>Residence II</h3><small>Residence · 3 photos</small></div>
+      </button>
+      <button class="card reveal" data-cat="residential" data-name="Residence III" data-kind="Residence" data-imgs="[&quot;residential-residence-iii-residence-1&quot;, &quot;residential-residence-iii-residence-2&quot;, &quot;residential-residence-iii-residence-3&quot;, &quot;residential-residence-iii-residence-4&quot;, &quot;residential-residence-iii-residence-5&quot;]">
+        <div class="card__img"><img src="img/residential-residence-iii-residence-1-sm.webp" srcset="img/residential-residence-iii-residence-1-sm.webp 700w, img/residential-residence-iii-residence-1.webp 1600w" sizes="(min-width:1000px) 50vw, 100vw" alt="Residence III, residence by Sara Sabeti" loading="lazy"></div>
+        <div class="card__meta"><h3>Residence III</h3><small>Residence · 5 photos</small></div>
+      </button>
+      <button class="card reveal" data-cat="residential" data-name="Residence IV" data-kind="Residence" data-imgs="[&quot;residential-residence-iv-residence-1&quot;, &quot;residential-residence-iv-residence-2&quot;]">
+        <div class="card__img"><img src="img/residential-residence-iv-residence-1-sm.webp" srcset="img/residential-residence-iv-residence-1-sm.webp 700w, img/residential-residence-iv-residence-1.webp 1600w" sizes="(min-width:1000px) 50vw, 100vw" alt="Residence IV, residence by Sara Sabeti" loading="lazy"></div>
+        <div class="card__meta"><h3>Residence IV</h3><small>Residence · 2 photos</small></div>
+      </button>
+      <div class="card card--group reveal" data-cat="product" data-name="Bic Perfume" data-kind="Product design" data-imgs="[&quot;product-bic-perfume-1&quot;, &quot;product-bic-perfume-2&quot;, &quot;product-bic-perfume-3&quot;, &quot;product-bic-perfume-4&quot;, &quot;product-bic-perfume-5&quot;, &quot;product-bic-perfume-6&quot;]">
+        <div class="group__head"><h3>Bic Perfume</h3><small>Product design · 6 photos</small></div>
+        <div class="group__grid">
+          <button class="thumb" data-i="0" aria-label="Bic Perfume, photo 1"><img src="img/product-bic-perfume-1-sm.webp" alt="Bic Perfume, product design by Sara Sabeti, photo 1" loading="lazy"></button>
+          <button class="thumb" data-i="1" aria-label="Bic Perfume, photo 2"><img src="img/product-bic-perfume-2-sm.webp" alt="Bic Perfume, product design by Sara Sabeti, photo 2" loading="lazy"></button>
+          <button class="thumb" data-i="2" aria-label="Bic Perfume, photo 3"><img src="img/product-bic-perfume-3-sm.webp" alt="Bic Perfume, product design by Sara Sabeti, photo 3" loading="lazy"></button>
+          <button class="thumb" data-i="3" aria-label="Bic Perfume, photo 4"><img src="img/product-bic-perfume-4-sm.webp" alt="Bic Perfume, product design by Sara Sabeti, photo 4" loading="lazy"></button>
+          <button class="thumb" data-i="4" aria-label="Bic Perfume, photo 5"><img src="img/product-bic-perfume-5-sm.webp" alt="Bic Perfume, product design by Sara Sabeti, photo 5" loading="lazy"></button>
+          <button class="thumb" data-i="5" aria-label="Bic Perfume, photo 6"><img src="img/product-bic-perfume-6-sm.webp" alt="Bic Perfume, product design by Sara Sabeti, photo 6" loading="lazy"></button>
+        </div>
+      </div>
+      <div class="card card--group reveal" data-cat="product" data-name="Wood &amp; Metal" data-kind="Product design" data-imgs="[&quot;product-wood--metal-1&quot;, &quot;product-wood--metal-2&quot;, &quot;product-wood--metal-3&quot;, &quot;product-wood--metal-4&quot;, &quot;product-wood--metal-5&quot;, &quot;product-wood--metal-6&quot;]">
+        <div class="group__head"><h3>Wood &amp; Metal</h3><small>Product design · 6 photos</small></div>
+        <div class="group__grid">
+          <button class="thumb" data-i="0" aria-label="Wood &amp; Metal, photo 1"><img src="img/product-wood--metal-1-sm.webp" alt="Wood &amp; Metal, product design by Sara Sabeti, photo 1" loading="lazy"></button>
+          <button class="thumb" data-i="1" aria-label="Wood &amp; Metal, photo 2"><img src="img/product-wood--metal-2-sm.webp" alt="Wood &amp; Metal, product design by Sara Sabeti, photo 2" loading="lazy"></button>
+          <button class="thumb" data-i="2" aria-label="Wood &amp; Metal, photo 3"><img src="img/product-wood--metal-3-sm.webp" alt="Wood &amp; Metal, product design by Sara Sabeti, photo 3" loading="lazy"></button>
+          <button class="thumb" data-i="3" aria-label="Wood &amp; Metal, photo 4"><img src="img/product-wood--metal-4-sm.webp" alt="Wood &amp; Metal, product design by Sara Sabeti, photo 4" loading="lazy"></button>
+          <button class="thumb" data-i="4" aria-label="Wood &amp; Metal, photo 5"><img src="img/product-wood--metal-5-sm.webp" alt="Wood &amp; Metal, product design by Sara Sabeti, photo 5" loading="lazy"></button>
+          <button class="thumb" data-i="5" aria-label="Wood &amp; Metal, photo 6"><img src="img/product-wood--metal-6-sm.webp" alt="Wood &amp; Metal, product design by Sara Sabeti, photo 6" loading="lazy"></button>
+        </div>
+      </div>
+      <div class="card card--group reveal" data-cat="product" data-name="Dining Table" data-kind="Product design" data-imgs="[&quot;product-dining-table-1&quot;, &quot;product-dining-table-2&quot;, &quot;product-dining-table-3&quot;, &quot;product-dining-table-4&quot;, &quot;product-dining-table-5&quot;, &quot;product-dining-table-6&quot;]">
+        <div class="group__head"><h3>Dining Table</h3><small>Product design · 6 photos</small></div>
+        <div class="group__grid">
+          <button class="thumb" data-i="0" aria-label="Dining Table, photo 1"><img src="img/product-dining-table-1-sm.webp" alt="Dining Table, product design by Sara Sabeti, photo 1" loading="lazy"></button>
+          <button class="thumb" data-i="1" aria-label="Dining Table, photo 2"><img src="img/product-dining-table-2-sm.webp" alt="Dining Table, product design by Sara Sabeti, photo 2" loading="lazy"></button>
+          <button class="thumb" data-i="2" aria-label="Dining Table, photo 3"><img src="img/product-dining-table-3-sm.webp" alt="Dining Table, product design by Sara Sabeti, photo 3" loading="lazy"></button>
+          <button class="thumb" data-i="3" aria-label="Dining Table, photo 4"><img src="img/product-dining-table-4-sm.webp" alt="Dining Table, product design by Sara Sabeti, photo 4" loading="lazy"></button>
+          <button class="thumb" data-i="4" aria-label="Dining Table, photo 5"><img src="img/product-dining-table-5-sm.webp" alt="Dining Table, product design by Sara Sabeti, photo 5" loading="lazy"></button>
+          <button class="thumb" data-i="5" aria-label="Dining Table, photo 6"><img src="img/product-dining-table-6-sm.webp" alt="Dining Table, product design by Sara Sabeti, photo 6" loading="lazy"></button>
+        </div>
+      </div>
+      <div class="card card--group reveal" data-cat="product" data-name="Coffee Table" data-kind="Product design" data-imgs="[&quot;product-coffee-table-1&quot;, &quot;product-coffee-table-2&quot;, &quot;product-coffee-table-3&quot;, &quot;product-coffee-table-4&quot;, &quot;product-coffee-table-5&quot;, &quot;product-coffee-table-6&quot;]">
+        <div class="group__head"><h3>Coffee Table</h3><small>Product design · 6 photos</small></div>
+        <div class="group__grid">
+          <button class="thumb" data-i="0" aria-label="Coffee Table, photo 1"><img src="img/product-coffee-table-1-sm.webp" alt="Coffee Table, product design by Sara Sabeti, photo 1" loading="lazy"></button>
+          <button class="thumb" data-i="1" aria-label="Coffee Table, photo 2"><img src="img/product-coffee-table-2-sm.webp" alt="Coffee Table, product design by Sara Sabeti, photo 2" loading="lazy"></button>
+          <button class="thumb" data-i="2" aria-label="Coffee Table, photo 3"><img src="img/product-coffee-table-3-sm.webp" alt="Coffee Table, product design by Sara Sabeti, photo 3" loading="lazy"></button>
+          <button class="thumb" data-i="3" aria-label="Coffee Table, photo 4"><img src="img/product-coffee-table-4-sm.webp" alt="Coffee Table, product design by Sara Sabeti, photo 4" loading="lazy"></button>
+          <button class="thumb" data-i="4" aria-label="Coffee Table, photo 5"><img src="img/product-coffee-table-5-sm.webp" alt="Coffee Table, product design by Sara Sabeti, photo 5" loading="lazy"></button>
+          <button class="thumb" data-i="5" aria-label="Coffee Table, photo 6"><img src="img/product-coffee-table-6-sm.webp" alt="Coffee Table, product design by Sara Sabeti, photo 6" loading="lazy"></button>
+        </div>
+      </div>
+      <div class="card card--doc reveal" data-cat="catalogue">
+        <a class="card__link" href="files/catalogue/deco-kitchen-catalogue.pdf" target="_blank" rel="noopener">
+          <div class="card__img"><img src="img/catalogue-deco-kitchen-catalogue-sm.webp" srcset="img/catalogue-deco-kitchen-catalogue-sm.webp 700w, img/catalogue-deco-kitchen-catalogue.webp 1600w" sizes="(min-width:1000px) 50vw, 100vw" alt="DECO Kitchen Catalogue, catalogue design by Sara Sabeti" loading="lazy"></div>
+          <div class="card__meta"><h3>DECO Kitchen Catalogue</h3><small>Catalogue design · PDF, 17 pages</small></div>
+        </a>
+        <a class="card__dl" href="files/catalogue/deco-kitchen-catalogue.pdf" download>Download PDF</a>
+      </div>
+      <div class="card card--doc reveal" data-cat="catalogue">
+        <a class="card__link" href="files/catalogue/vesta-furniture-catalogue.pdf" target="_blank" rel="noopener">
+          <div class="card__img"><img src="img/catalogue-vesta-furniture-catalogue-sm.webp" srcset="img/catalogue-vesta-furniture-catalogue-sm.webp 700w, img/catalogue-vesta-furniture-catalogue.webp 1600w" sizes="(min-width:1000px) 50vw, 100vw" alt="Vesta Furniture Catalogue, catalogue design by Sara Sabeti" loading="lazy"></div>
+          <div class="card__meta"><h3>Vesta Furniture Catalogue</h3><small>Catalogue design · PDF, 26 pages</small></div>
+        </a>
+        <a class="card__dl" href="files/catalogue/vesta-furniture-catalogue.pdf" download>Download PDF</a>
+      </div>
+      <div class="card card--doc reveal" data-cat="university">
+        <a class="card__link" href="files/university/adaptive-reuse-abbotsford-convent.pdf" target="_blank" rel="noopener">
+          <div class="card__img"><img src="img/university-adaptive-reuse-abbotsford-convent-sm.webp" srcset="img/university-adaptive-reuse-abbotsford-convent-sm.webp 700w, img/university-adaptive-reuse-abbotsford-convent.webp 1600w" sizes="(min-width:1000px) 50vw, 100vw" alt="Abbotsford Convent, adaptive reuse project by Sara Sabeti" loading="lazy"></div>
+          <div class="card__meta"><h3>Abbotsford Convent</h3><small>Adaptive reuse project · PDF, 22 pages</small></div>
+        </a>
+      </div>
+      <div class="card card--doc reveal" data-cat="university">
+        <a class="card__link" href="files/university/interior-design-studio-2.pdf" target="_blank" rel="noopener">
+          <div class="card__img"><img src="img/university-interior-design-studio-2-sm.webp" srcset="img/university-interior-design-studio-2-sm.webp 700w, img/university-interior-design-studio-2.webp 1600w" sizes="(min-width:1000px) 50vw, 100vw" alt="Creative Art Community Hub, interior design studio ii by Sara Sabeti" loading="lazy"></div>
+          <div class="card__meta"><h3>Creative Art Community Hub</h3><small>Interior Design Studio II · PDF, 36 pages</small></div>
+        </a>
+      </div>
+      <div class="card card--doc reveal" data-cat="university">
+        <a class="card__link" href="files/university/interior-design-studio-capstone.pdf" target="_blank" rel="noopener">
+          <div class="card__img"><img src="img/university-interior-design-studio-capstone-sm.webp" srcset="img/university-interior-design-studio-capstone-sm.webp 700w, img/university-interior-design-studio-capstone.webp 1600w" sizes="(min-width:1000px) 50vw, 100vw" alt="Capstone Project, interior design studio by Sara Sabeti" loading="lazy"></div>
+          <div class="card__meta"><h3>Capstone Project</h3><small>Interior Design Studio · PDF, 42 pages</small></div>
+        </a>
+      </div>
+      <div class="card card--doc reveal" data-cat="university">
+        <a class="card__link" href="files/university/pop-up-design.pdf" target="_blank" rel="noopener">
+          <div class="card__img"><img src="img/university-pop-up-design-sm.webp" srcset="img/university-pop-up-design-sm.webp 700w, img/university-pop-up-design.webp 1600w" sizes="(min-width:1000px) 50vw, 100vw" alt="Pop Up Design, university project by Sara Sabeti" loading="lazy"></div>
+          <div class="card__meta"><h3>Pop Up Design</h3><small>University project · PDF, 6 pages</small></div>
+        </a>
+      </div>
+      <div class="card card--doc reveal" data-cat="university">
+        <a class="card__link" href="files/university/public-spaces-laneway.pdf" target="_blank" rel="noopener">
+          <div class="card__img"><img src="img/university-public-spaces-laneway-sm.webp" srcset="img/university-public-spaces-laneway-sm.webp 700w, img/university-public-spaces-laneway.webp 1600w" sizes="(min-width:1000px) 50vw, 100vw" alt="Laneway Project, public spaces by Sara Sabeti" loading="lazy"></div>
+          <div class="card__meta"><h3>Laneway Project</h3><small>Public spaces · PDF, 30 pages</small></div>
+        </a>
+      </div>
+      <div class="card card--doc reveal" data-cat="university">
+        <a class="card__link" href="files/university/studio-1-nimany.pdf" target="_blank" rel="noopener">
+          <div class="card__img"><img src="img/university-studio-1-nimany-sm.webp" srcset="img/university-studio-1-nimany-sm.webp 700w, img/university-studio-1-nimany.webp 1600w" sizes="(min-width:1000px) 50vw, 100vw" alt="Nimany, studio 1 by Sara Sabeti" loading="lazy"></div>
+          <div class="card__meta"><h3>Nimany</h3><small>Studio 1 · PDF, 16 pages</small></div>
+        </a>
+      </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <p class="eyebrow">Work with me</p>
+      <h2 class="reveal">Let's design your space</h2>
+      <p>Tell me about your project, big or small. I'd love to hear from you.</p>
+      <ul class="contact__list">
+        <li><a class="btn" href="https://wa.me/61405373882">WhatsApp</a></li>
+        <li><a class="btn" href="https://t.me/+61405373882" target="_blank" rel="noopener">Telegram</a></li>
+        <li><a class="btn" href="tel:+61405373882">Call</a></li>
+        <li><a class="btn" href="mailto:sara_star_s@yahoo.com">Email</a></li>
+        <li><a class="btn" href="https://www.instagram.com/sara_designworks/" target="_blank" rel="noopener">Instagram</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <img src="img/logo.png" alt="Sara Sabeti" width="924" height="341" loading="lazy">
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <small>&copy; 2026 Sara Sabeti. All rights reserved.</small>
+  </footer>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Project gallery">
+    <div class="lb__bar">
+      <div><h3></h3><small></small></div>
+      <button class="lb__close" aria-label="Close">&times;</button>
+    </div>
+    <div class="lb__track"></div>
+    <div class="lb__foot">
+      <button class="lb__nav lb__prev" aria-label="Previous image">&#8592;</button>
+      <span class="lb__count"></span>
+      <button class="lb__nav lb__next" aria-label="Next image">&#8594;</button>
+    </div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,66 @@
+[
+ {
+  "cat": "catalogue",
+  "name": "DECO Kitchen Catalogue",
+  "kind": "Catalogue design",
+  "pdf": "files/catalogue/deco-kitchen-catalogue.pdf",
+  "cover": "catalogue-deco-kitchen-catalogue",
+  "pages": 17
+ },
+ {
+  "cat": "catalogue",
+  "name": "Vesta Furniture Catalogue",
+  "kind": "Catalogue design",
+  "pdf": "files/catalogue/vesta-furniture-catalogue.pdf",
+  "cover": "catalogue-vesta-furniture-catalogue",
+  "pages": 26
+ },
+ {
+  "cat": "university",
+  "name": "Abbotsford Convent",
+  "kind": "Adaptive reuse project",
+  "pdf": "files/university/adaptive-reuse-abbotsford-convent.pdf",
+  "cover": "university-adaptive-reuse-abbotsford-convent",
+  "pages": 22
+ },
+ {
+  "cat": "university",
+  "name": "Creative Art Community Hub",
+  "kind": "Interior Design Studio II",
+  "pdf": "files/university/interior-design-studio-2.pdf",
+  "cover": "university-interior-design-studio-2",
+  "pages": 36
+ },
+ {
+  "cat": "university",
+  "name": "Capstone Project",
+  "kind": "Interior Design Studio",
+  "pdf": "files/university/interior-design-studio-capstone.pdf",
+  "cover": "university-interior-design-studio-capstone",
+  "pages": 42
+ },
+ {
+  "cat": "university",
+  "name": "Pop Up Design",
+  "kind": "University project",
+  "pdf": "files/university/pop-up-design.pdf",
+  "cover": "university-pop-up-design",
+  "pages": 6
+ },
+ {
+  "cat": "university",
+  "name": "Laneway Project",
+  "kind": "Public spaces",
+  "pdf": "files/university/public-spaces-laneway.pdf",
+  "cover": "university-public-spaces-laneway",
+  "pages": 30
+ },
+ {
+  "cat": "university",
+  "name": "Nimany",
+  "kind": "Studio 1",
+  "pdf": "files/university/studio-1-nimany.pdf",
+  "cover": "university-studio-1-nimany",
+  "pages": 16
+ }
+]

@@ -1,0 +1,917 @@
+[
+{
+"cat": "kitchen",
+"name": "Shahran",
+"kind": "Modern kitchen",
+"imgs": [
+[
+"kitchen-shahran-modern-kitchen-1",
+1600,
+1130
+],
+[
+"kitchen-shahran-modern-kitchen-2",
+1600,
+1200
+],
+[
+"kitchen-shahran-modern-kitchen-3",
+1600,
+1200
+],
+[
+"kitchen-shahran-modern-kitchen-4",
+1600,
+1200
+],
+[
+"kitchen-shahran-modern-kitchen-5",
+1600,
+1200
+],
+[
+"kitchen-shahran-modern-kitchen-6",
+1600,
+1200
+],
+[
+"kitchen-shahran-modern-kitchen-7",
+1600,
+1200
+]
+]
+},
+{
+"cat": "kitchen",
+"name": "Vanak",
+"kind": "Modern kitchen",
+"imgs": [
+[
+"kitchen-vanak-modern-kitchen-1",
+2000,
+1400
+],
+[
+"kitchen-vanak-modern-kitchen-2",
+2000,
+1500
+],
+[
+"kitchen-vanak-modern-kitchen-3",
+2000,
+1500
+],
+[
+"kitchen-vanak-modern-kitchen-4",
+2000,
+1500
+]
+]
+},
+{
+"cat": "kitchen",
+"name": "Zafar",
+"kind": "Modern kitchen",
+"imgs": [
+[
+"kitchen-zafar-modern-kitchen-1",
+1600,
+1120
+],
+[
+"kitchen-zafar-modern-kitchen-2",
+1600,
+1200
+],
+[
+"kitchen-zafar-modern-kitchen-3",
+1600,
+1200
+]
+]
+},
+{
+"cat": "kitchen",
+"name": "Georgia",
+"kind": "Modern kitchen",
+"imgs": [
+[
+"kitchen-georgia-modern-kitchen-1",
+1000,
+700
+],
+[
+"kitchen-georgia-modern-kitchen-2",
+1000,
+671
+]
+]
+},
+{
+"cat": "kitchen",
+"name": "Kaj",
+"kind": "Modern kitchen",
+"imgs": [
+[
+"kitchen-kaj-modern-kitchen-1",
+1200,
+850
+],
+[
+"kitchen-kaj-modern-kitchen-2",
+1200,
+900
+],
+[
+"kitchen-kaj-modern-kitchen-3",
+1200,
+900
+]
+]
+},
+{
+"cat": "kitchen",
+"name": "Farahzadi",
+"kind": "Modern kitchen",
+"imgs": [
+[
+"kitchen-farahzadi-modern-kitchen-1",
+1754,
+1230
+],
+[
+"kitchen-farahzadi-modern-kitchen-2",
+2000,
+1500
+]
+]
+},
+{
+"cat": "kitchen",
+"name": "Sarv",
+"kind": "Modern kitchen",
+"imgs": [
+[
+"kitchen-sarv-modern-kitchen-1",
+1600,
+1110
+],
+[
+"kitchen-sarv-modern-kitchen-2",
+1600,
+1074
+],
+[
+"kitchen-sarv-modern-kitchen-3",
+1600,
+1074
+]
+]
+},
+{
+"cat": "kitchen",
+"name": "Shahran",
+"kind": "Classic kitchen",
+"imgs": [
+[
+"kitchen-shahran-classic-kitchen-1",
+1600,
+1150
+],
+[
+"kitchen-shahran-classic-kitchen-2",
+1600,
+1200
+],
+[
+"kitchen-shahran-classic-kitchen-3",
+1600,
+1200
+],
+[
+"kitchen-shahran-classic-kitchen-4",
+1600,
+1200
+],
+[
+"kitchen-shahran-classic-kitchen-5",
+1600,
+1200
+],
+[
+"kitchen-shahran-classic-kitchen-6",
+1600,
+1200
+]
+]
+},
+{
+"cat": "kitchen",
+"name": "Sarv",
+"kind": "Classic kitchen",
+"imgs": [
+[
+"kitchen-sarv-classic-kitchen-1",
+1600,
+1150
+],
+[
+"kitchen-sarv-classic-kitchen-2",
+1600,
+1140
+],
+[
+"kitchen-sarv-classic-kitchen-3",
+1600,
+1200
+],
+[
+"kitchen-sarv-classic-kitchen-4",
+1600,
+1200
+]
+]
+},
+{
+"cat": "kitchen",
+"name": "Heravi",
+"kind": "Classic kitchen",
+"imgs": [
+[
+"kitchen-heravi-classic-kitchen-1",
+2000,
+1430
+],
+[
+"kitchen-heravi-classic-kitchen-2",
+2000,
+1500
+],
+[
+"kitchen-heravi-classic-kitchen-3",
+1928,
+1500
+],
+[
+"kitchen-heravi-classic-kitchen-4",
+2000,
+1500
+],
+[
+"kitchen-heravi-classic-kitchen-5",
+2000,
+1500
+]
+]
+},
+{
+"cat": "kitchen",
+"name": "Pasdaran",
+"kind": "Classic kitchen",
+"imgs": [
+[
+"kitchen-pasdaran-classic-kitchen-1",
+1600,
+1140
+],
+[
+"kitchen-pasdaran-classic-kitchen-2",
+1600,
+1200
+]
+]
+},
+{
+"cat": "kitchen",
+"name": "24 Metri",
+"kind": "Classic kitchen",
+"imgs": [
+[
+"kitchen-24-metri-classic-kitchen-1",
+1600,
+1140
+],
+[
+"kitchen-24-metri-classic-kitchen-2",
+1600,
+1200
+]
+]
+},
+{
+"cat": "kitchen",
+"name": "24 Metri II",
+"kind": "Classic kitchen",
+"imgs": [
+[
+"kitchen-24-metri-ii-classic-kitchen-1",
+1600,
+1150
+]
+]
+},
+{
+"cat": "office",
+"name": "Saadat Abad",
+"kind": "Office",
+"imgs": [
+[
+"office-saadat-abad-office-1",
+1600,
+1200
+],
+[
+"office-saadat-abad-office-2",
+1600,
+1200
+],
+[
+"office-saadat-abad-office-3",
+1600,
+1200
+],
+[
+"office-saadat-abad-office-4",
+1600,
+1200
+],
+[
+"office-saadat-abad-office-5",
+1600,
+1200
+],
+[
+"office-saadat-abad-office-6",
+1600,
+1200
+],
+[
+"office-saadat-abad-office-7",
+1600,
+1200
+],
+[
+"office-saadat-abad-office-8",
+1600,
+1200
+],
+[
+"office-saadat-abad-office-9",
+1600,
+1200
+],
+[
+"office-saadat-abad-office-10",
+1600,
+1200
+],
+[
+"office-saadat-abad-office-11",
+1600,
+1200
+],
+[
+"office-saadat-abad-office-12",
+1600,
+1200
+],
+[
+"office-saadat-abad-office-13",
+1600,
+1200
+],
+[
+"office-saadat-abad-office-14",
+1600,
+1200
+],
+[
+"office-saadat-abad-office-15",
+1600,
+1200
+],
+[
+"office-saadat-abad-office-16",
+1600,
+1200
+]
+]
+},
+{
+"cat": "office",
+"name": "Pasdaran I",
+"kind": "Office",
+"imgs": [
+[
+"office-pasdaran-i-office-1",
+1600,
+1200
+],
+[
+"office-pasdaran-i-office-2",
+1600,
+1200
+],
+[
+"office-pasdaran-i-office-3",
+1600,
+1200
+],
+[
+"office-pasdaran-i-office-4",
+1600,
+1200
+],
+[
+"office-pasdaran-i-office-5",
+1600,
+1200
+],
+[
+"office-pasdaran-i-office-6",
+1600,
+1200
+],
+[
+"office-pasdaran-i-office-7",
+1600,
+1200
+],
+[
+"office-pasdaran-i-office-8",
+1600,
+1200
+],
+[
+"office-pasdaran-i-office-9",
+1600,
+1200
+],
+[
+"office-pasdaran-i-office-10",
+1600,
+1200
+]
+]
+},
+{
+"cat": "office",
+"name": "Pasdaran II",
+"kind": "Office",
+"imgs": [
+[
+"office-pasdaran-ii-office-1",
+1600,
+1200
+],
+[
+"office-pasdaran-ii-office-2",
+1600,
+1200
+],
+[
+"office-pasdaran-ii-office-3",
+1600,
+1200
+],
+[
+"office-pasdaran-ii-office-4",
+1600,
+1200
+],
+[
+"office-pasdaran-ii-office-5",
+1600,
+1200
+],
+[
+"office-pasdaran-ii-office-6",
+1600,
+1200
+],
+[
+"office-pasdaran-ii-office-7",
+1600,
+1200
+]
+]
+},
+{
+"cat": "office",
+"name": "Georgia",
+"kind": "Office",
+"imgs": [
+[
+"office-georgia-office-1",
+1000,
+750
+],
+[
+"office-georgia-office-2",
+1000,
+750
+],
+[
+"office-georgia-office-3",
+1000,
+750
+],
+[
+"office-georgia-office-4",
+1000,
+750
+],
+[
+"office-georgia-office-5",
+1000,
+750
+],
+[
+"office-georgia-office-6",
+1000,
+750
+],
+[
+"office-georgia-office-7",
+1000,
+750
+],
+[
+"office-georgia-office-8",
+1000,
+750
+],
+[
+"office-georgia-office-9",
+1000,
+750
+],
+[
+"office-georgia-office-10",
+1000,
+750
+],
+[
+"office-georgia-office-11",
+1000,
+750
+],
+[
+"office-georgia-office-12",
+1000,
+750
+],
+[
+"office-georgia-office-13",
+1200,
+900
+]
+]
+},
+{
+"cat": "residential",
+"name": "Georgia (Wake)",
+"kind": "Residence",
+"imgs": [
+[
+"residential-georgia-wake-residence-1",
+1200,
+850
+],
+[
+"residential-georgia-wake-residence-2",
+1200,
+850
+],
+[
+"residential-georgia-wake-residence-3",
+1200,
+850
+]
+]
+},
+{
+"cat": "residential",
+"name": "Tabriz",
+"kind": "Residence",
+"imgs": [
+[
+"residential-tabriz-residence-1",
+1920,
+1350
+],
+[
+"residential-tabriz-residence-2",
+780,
+500
+]
+]
+},
+{
+"cat": "residential",
+"name": "Fereshteh",
+"kind": "Residence",
+"imgs": [
+[
+"residential-fereshteh-residence-1",
+939,
+660
+],
+[
+"residential-fereshteh-residence-2",
+4000,
+2720
+]
+]
+},
+{
+"cat": "residential",
+"name": "Elahiyeh",
+"kind": "Residence",
+"imgs": [
+[
+"residential-elahiyeh-residence-1",
+1410,
+1000
+],
+[
+"residential-elahiyeh-residence-2",
+700,
+500
+],
+[
+"residential-elahiyeh-residence-3",
+700,
+500
+],
+[
+"residential-elahiyeh-residence-4",
+2048,
+1575
+]
+]
+},
+{
+"cat": "residential",
+"name": "Georgia II",
+"kind": "Residence",
+"imgs": [
+[
+"residential-georgia-ii-residence-1",
+2400,
+1700
+],
+[
+"residential-georgia-ii-residence-2",
+1920,
+1280
+],
+[
+"residential-georgia-ii-residence-3",
+1200,
+850
+]
+]
+},
+{
+"cat": "residential",
+"name": "Residence I",
+"kind": "Residence",
+"imgs": [
+[
+"residential-residence-i-residence-1",
+1200,
+850
+],
+[
+"residential-residence-i-residence-2",
+1200,
+800
+],
+[
+"residential-residence-i-residence-3",
+1200,
+800
+]
+]
+},
+{
+"cat": "residential",
+"name": "Residence II",
+"kind": "Residence",
+"imgs": [
+[
+"residential-residence-ii-residence-1",
+1200,
+800
+],
+[
+"residential-residence-ii-residence-2",
+2000,
+1300
+],
+[
+"residential-residence-ii-residence-3",
+2000,
+1300
+]
+]
+},
+{
+"cat": "residential",
+"name": "Residence III",
+"kind": "Residence",
+"imgs": [
+[
+"residential-residence-iii-residence-1",
+1800,
+1200
+],
+[
+"residential-residence-iii-residence-2",
+1800,
+1200
+],
+[
+"residential-residence-iii-residence-3",
+1800,
+1200
+],
+[
+"residential-residence-iii-residence-4",
+1800,
+1200
+],
+[
+"residential-residence-iii-residence-5",
+1800,
+1200
+]
+]
+},
+{
+"cat": "residential",
+"name": "Residence IV",
+"kind": "Residence",
+"imgs": [
+[
+"residential-residence-iv-residence-1",
+1200,
+800
+],
+[
+"residential-residence-iv-residence-2",
+1800,
+1200
+]
+]
+},
+{
+"cat": "product",
+"name": "Bic Perfume",
+"kind": "Product design",
+"imgs": [
+[
+"product-bic-perfume-1",
+1039,
+732
+],
+[
+"product-bic-perfume-2",
+1040,
+733
+],
+[
+"product-bic-perfume-3",
+1039,
+732
+],
+[
+"product-bic-perfume-4",
+1039,
+732
+],
+[
+"product-bic-perfume-5",
+1039,
+733
+],
+[
+"product-bic-perfume-6",
+1039,
+732
+]
+]
+},
+{
+"cat": "product",
+"name": "Wood & Metal",
+"kind": "Product design",
+"imgs": [
+[
+"product-wood--metal-1",
+768,
+550
+],
+[
+"product-wood--metal-2",
+783,
+550
+],
+[
+"product-wood--metal-3",
+1033,
+733
+],
+[
+"product-wood--metal-4",
+1080,
+810
+],
+[
+"product-wood--metal-5",
+1080,
+810
+],
+[
+"product-wood--metal-6",
+1080,
+810
+]
+]
+},
+{
+"cat": "product",
+"name": "Dining Table",
+"kind": "Product design",
+"imgs": [
+[
+"product-dining-table-1",
+1000,
+700
+],
+[
+"product-dining-table-2",
+1000,
+700
+],
+[
+"product-dining-table-3",
+1000,
+700
+],
+[
+"product-dining-table-4",
+1000,
+700
+],
+[
+"product-dining-table-5",
+1000,
+700
+],
+[
+"product-dining-table-6",
+1000,
+700
+]
+]
+},
+{
+"cat": "product",
+"name": "Coffee Table",
+"kind": "Product design",
+"imgs": [
+[
+"product-coffee-table-1",
+1000,
+700
+],
+[
+"product-coffee-table-2",
+1000,
+700
+],
+[
+"product-coffee-table-3",
+1000,
+700
+],
+[
+"product-coffee-table-4",
+1000,
+700
+],
+[
+"product-coffee-table-5",
+1000,
+700
+],
+[
+"product-coffee-table-6",
+1000,
+700
+]
+]
+}
+]

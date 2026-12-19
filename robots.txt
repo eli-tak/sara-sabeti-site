@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://eli-tak.github.io/sara-sabeti-site/sitemap.xml

@@ -1,6 +1,6 @@
 /* ===== Sara Sabeti: palette from the original site ===== */
 @font-face{font-family:"Antic Didone";src:url(fonts/AnticDidone-Regular.ttf) format("truetype");font-display:swap}
-:root{
+:root{--top-gap:clamp(2rem,4vw,3.5rem);
   --bg:#f1e5e5;          /* rgb(241,229,229) original background */
   --bg-2:#f8f1f1;        /* lighter tint for alternating sections */
   --accent:#aa8888;      /* rgb(170,136,136) original accent */
@@ -55,7 +55,7 @@ h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.15;letter-spacin
 .hero .eyebrow{color:#fff}
 
 /* ===== Intro / About (split) ===== */
-.split{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(2rem,6vw,6rem);align-items:center;padding:clamp(4rem,10vw,8rem) var(--pad);max-width:1400px;margin:auto}
+.split{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(2rem,6vw,6rem);align-items:center;padding:var(--top-gap) var(--pad) clamp(4rem,10vw,8rem);max-width:1400px;margin:auto}
 .split__img img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:top}
 .split h2{font-size:clamp(2rem,4vw,3.2rem);margin:.8rem 0 1.5rem}
 .split p{color:var(--dark);margin-bottom:1rem;max-width:60ch;text-align:justify;hyphens:auto}
@@ -69,7 +69,7 @@ h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.15;letter-spacin
 .quote blockquote{position:relative;z-index:1;font-family:var(--serif);font-size:clamp(1.6rem,3.6vw,3rem);max-width:22ch;margin:auto;line-height:1.25}
 
 /* ===== Projects ===== */
-.projects{padding:clamp(4rem,10vw,8rem) var(--pad);background:#fff}
+.projects{padding:var(--top-gap) var(--pad) clamp(4rem,10vw,8rem);background:#fff}
 .section-head{text-align:center;margin-bottom:2.5rem}
 .section-head h2{font-size:clamp(2rem,4vw,3.2rem);margin-top:.6rem}
 .filters{display:flex;flex-wrap:wrap;justify-content:center;gap:.6rem;margin-bottom:3rem}
@@ -106,7 +106,7 @@ h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.15;letter-spacin
 .lb__count{font-size:.8rem;letter-spacing:.2em;min-width:5ch;text-align:center}
 
 /* ===== Contact + footer ===== */
-.contact{padding:clamp(4rem,10vw,8rem) var(--pad);text-align:center}
+.contact{padding:var(--top-gap) var(--pad) clamp(4rem,10vw,8rem);text-align:center}
 .contact h2{font-size:clamp(2rem,4vw,3.2rem);margin:.6rem 0 1rem}
 .contact p{color:var(--dark);max-width:52ch;margin:0 auto 2.5rem}
 .contact__list{display:flex;flex-wrap:wrap;justify-content:center;gap:1rem;list-style:none}
@@ -147,5 +147,8 @@ h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.15;letter-spacin
 .card__dl::after{content:" \2193"}
 .card__dl:hover{color:var(--accent)}
 
-/* ===== Small white gap between the menu bar and the hero photo (remove this rule to undo) ===== */
-.hero{margin-top:clamp(12px,1.8vw,28px)}
+/* ===== White gap under the menu: the same for Home, About, Projects and Contact (change --top-gap to adjust) ===== */
+.hero{margin-top:var(--top-gap);scroll-margin-top:var(--top-gap)}
+
+/* Contact fills the screen so its top gap matches the other sections when the menu link is clicked */
+.contact{min-height:calc(100svh - var(--header-h) - var(--foot-h,140px))}

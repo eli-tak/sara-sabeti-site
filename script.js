@@ -82,3 +82,6 @@ lb.addEventListener('keydown', e => {
   if (e.key === 'ArrowRight') go(1);
   if (e.key === 'ArrowLeft') go(-1);
 });
+
+// Footer height, used so the Contact section can fill the screen
+(function(){const f=document.querySelector('.footer');if(!f)return;const set=()=>document.documentElement.style.setProperty('--foot-h',f.offsetHeight+'px');set();addEventListener('resize',set);})();
